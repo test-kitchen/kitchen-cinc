@@ -576,7 +576,7 @@ describe Kitchen::Provisioner::CincBase do
         config[:attributes] = { "one" => { "two" => "three" } }
         provisioner.create_sandbox
 
-        _(json["one"]).must_equal("two" => "three")
+        _(json["one"]).must_equal({ "two" => "three" })
       end
 
       it "creates a json file with run_list" do

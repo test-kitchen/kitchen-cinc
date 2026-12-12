@@ -24,7 +24,7 @@ Gem::Specification.new do |gem|
   gem.files         = %w{LICENSE kitchen-cinc.gemspec Gemfile Rakefile} + Dir.glob("{lib,support}/**/*")
   gem.require_paths = ["lib"]
 
-  gem.required_ruby_version = ">= 3.1"
+  gem.required_ruby_version = ">= 4.0"
 
   gem.add_dependency "test-kitchen",       ">= 4.0"
   gem.add_dependency "mixlib-install",     ">= 3.14"
