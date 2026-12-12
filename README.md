@@ -21,7 +21,7 @@ This Test Kitchen plugin provides provisioners that automatically download and i
 
 ## Requirements
 
-- Ruby 3.1 or newer.
+- Ruby 4.0 or newer on the machine running Test Kitchen.
 - Test Kitchen 4.0 or newer.
 - A Test Kitchen driver for wherever you want to converge — for example
   [kitchen-vagrant][kitchen_vagrant], [kitchen-dokken][kitchen_dokken], or
